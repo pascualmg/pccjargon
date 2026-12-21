@@ -1,4 +1,9 @@
-# PccJargon , el diccionario prohibido
+# PccJargon, el diccionario prohibido
+
+La jerga que se habla en las oficinas de programadores y que la RAE no va a aceptar nunca. Mitad inglés,
+mitad castellano, cien por cien verdad. Cada palabra tiene su enlace directo: pásaselo a quien no te entienda.
+
+**Palabras:** [floodear](#floodear) · [harcodear](#harcodear) · [passear](#passear) · [programear](#programear) · [pushear](#pushear)
 
 ## floodear
 Dícese de inundar un chat con mensajes seguidos, uno detrás de otro, sin dejar meter baza al de enfrente. Viene del inglés *flood* (inundación). El floodeador no escribe un párrafo: escribe ocho mensajes de una línea, y el móvil de la víctima vibra como una lavadora centrifugando. Suele acabar con la disculpa ritual: «ya paro de floodearte», que nunca es verdad.
@@ -13,20 +18,63 @@ while true; do enviar-mensaje "¿has visto mi último commit?"; done   # floodeo
 ```
 
 **Ver también:** [programear](#programear)
+## harcodear
+Acción de settear el valor de una variable, objeto o función con un valor literal, escrito a fuego en el código, en vez de sacarlo de una constante o de la configuración como deberías. Funciona perfectamente hasta el día que ese valor cambia y hay que buscarlo en cuarenta ficheros, a las tres de la mañana, con producción caída. Del inglés *hardcode*: código duro, como la cabeza del que lo escribió.
 
-## harcodear:
-Acción de settear el valor de una variable, objeto o funcion con un valor literal. En vez de hacerlo con una constante como deberías.
-## passear:
-Dícese de el método utilizado para llevarse una variable , o funcion desde un scope superior a uno inferior pasandola como parámetro en las subsecuentes llamadas de forma anidada.
-Ejemplo: 
-```Javascript
-var foo 
-function A(param) {B(param)}
-function B(param) {C(param)}
+**Ejemplos:**
+- «¿Por qué en producción manda los correos a pruebas@ejemplo.com?» «Ah, eso lo harcodeé para probar.»
+- «No lo harcodees, que luego nos acordamos todos de tu madre.»
 
-A(foo) //passea el parametro foo 
+```javascript
+const iva = 0.21          // harcodeado: el día que cambie el IVA, a buscarlo
+const precio = base * 1.21 // harcodeado y además repetido: nivel experto
 ```
-## pushear 
 
-## programear 
-Casi sinónimo de programar,con la sutil diferencia de hacerlo como te salga de la picha( de ahi lo de mear). Independientemente del objetivo final de la tarea a llevar a cabo y de las normas impuestas.
+**Ver también:** [programear](#programear)
+
+## passear
+Dícese del método utilizado para llevarse una variable o función desde un scope superior a uno inferior pasándola como parámetro en las subsecuentes llamadas de forma anidada. La variable va de función en función como el paquete de una mensajería: nadie la usa, todos la reenvían, y solo la abre el último de la fila.
+
+**Ejemplos:**
+- «Esta función recibe doce parámetros y solo usa uno; los otros once los passea.»
+- «Deja de passear el usuario por toda la aplicación, que parece un mochilero.»
+
+```javascript
+var foo
+function A(param) { B(param) }
+function B(param) { C(param) }
+function C(param) { console.log(param) } // por fin alguien lo usa
+
+A(foo) // passea el parámetro foo
+```
+
+**Ver también:** [programear](#programear)
+
+## programear
+Casi sinónimo de programar, con la sutil diferencia de hacerlo como te salga de la picha (de ahí lo de mear). Independientemente del objetivo final de la tarea a llevar a cabo y de las normas impuestas. El código programeado funciona, nadie sabe por qué, y nadie se atreve a tocarlo.
+
+**Ejemplos:**
+- «Esto no lo ha programado nadie: esto está programeado.»
+- «Tenía prisa y lo programeé; ya lo refactorizo» (spoiler: nunca).
+
+```javascript
+if (usuario == "admin" || usuario == "Admin" || usuario == "ADMIN " || true) {
+  // por si acaso
+}
+```
+
+**Ver también:** [harcodear](#harcodear) · [pushear](#pushear)
+
+## pushear
+Subir tus cambios al repositorio compartido para que el resto del equipo los disfrute (o los sufra). Del inglés *push*, empujar, que es justo lo que haces: empujar tu código hacia los demás y huir. Su variante más temida es pushear un viernes a las seis de la tarde, y la más letal, pushear con fuerza (*force push*), que borra el trabajo de tus compañeros como quien pisa un castillo de arena.
+
+**Ejemplos:**
+- «Ya está pusheado, que me voy de vacaciones.»
+- «¿Quién ha pusheado a main sin pasar los tests?» (silencio en la oficina)
+
+```bash
+git push              # pushear
+git push --force      # pushear y que Dios reparta suerte
+```
+
+**Ver también:** [programear](#programear)
