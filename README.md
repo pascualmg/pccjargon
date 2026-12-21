@@ -3,7 +3,23 @@
 La jerga que se habla en las oficinas de programadores y que la RAE no va a aceptar nunca. Mitad inglés,
 mitad castellano, cien por cien verdad. Cada palabra tiene su enlace directo: pásaselo a quien no te entienda.
 
-**Palabras:** [floodear](#floodear) · [harcodear](#harcodear) · [passear](#passear) · [programear](#programear) · [pushear](#pushear) · [remotear](#remotear)
+**Palabras:** [deployar](#deployar) · [floodear](#floodear) · [harcodear](#harcodear) · [passear](#passear) · [programear](#programear) · [pushear](#pushear) · [remotear](#remotear)
+
+## deployar
+Llevar tu código de tu ordenador, donde funcionaba perfectamente, a producción, donde lo usan clientes de verdad y deja de funcionar al instante. Del inglés *deploy*, desplegar, como un paracaídas: si se abre, eres un héroe; si no, la caída la ve toda la empresa. Va acompañado de un ritual: refrescar los logs sin parpadear, aguantar la respiración y prometer a los dioses que nunca más deployarás un viernes.
+
+**Ejemplos:**
+- «Deployo y me voy a comer.» (no come: se pasa la tarde arreglando lo que ha deployado)
+- «En mi máquina funciona.» «Pues deployamos tu máquina.»
+- «¿Quién ha deployado?» es la frase más temida de cualquier oficina, sobre todo un viernes a las seis.
+
+```bash
+git push && deploy prod     # deployar
+tail -f /var/log/errores    # lo que haces los siguientes 40 minutos
+deploy rollback             # deployar marcha atrás, con cara de que no ha pasado nada
+```
+
+**Ver también:** [pushear](#pushear) · [programear](#programear)
 
 ## floodear
 Dícese de inundar un chat con mensajes seguidos, uno detrás de otro, sin dejar meter baza al de enfrente. Viene del inglés *flood* (inundación). El floodeador no escribe un párrafo: escribe ocho mensajes de una línea, y el móvil de la víctima vibra como una lavadora centrifugando. Suele acabar con la disculpa ritual: «ya paro de floodearte», que nunca es verdad.
