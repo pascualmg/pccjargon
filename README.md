@@ -3,7 +3,7 @@
 La jerga que se habla en las oficinas de programadores y que la RAE no va a aceptar nunca. Mitad inglés,
 mitad castellano, cien por cien verdad. Cada palabra tiene su enlace directo: pásaselo a quien no te entienda.
 
-**Palabras:** [floodear](#floodear) · [harcodear](#harcodear) · [passear](#passear) · [programear](#programear) · [pushear](#pushear)
+**Palabras:** [floodear](#floodear) · [harcodear](#harcodear) · [passear](#passear) · [programear](#programear) · [pushear](#pushear) · [remotear](#remotear)
 
 ## floodear
 Dícese de inundar un chat con mensajes seguidos, uno detrás de otro, sin dejar meter baza al de enfrente. Viene del inglés *flood* (inundación). El floodeador no escribe un párrafo: escribe ocho mensajes de una línea, y el móvil de la víctima vibra como una lavadora centrifugando. Suele acabar con la disculpa ritual: «ya paro de floodearte», que nunca es verdad.
@@ -63,7 +63,7 @@ if (usuario == "admin" || usuario == "Admin" || usuario == "ADMIN " || true) {
 }
 ```
 
-**Ver también:** [harcodear](#harcodear) · [pushear](#pushear)
+**Ver también:** [harcodear](#harcodear) · [pushear](#pushear) · [remotear](#remotear)
 
 ## pushear
 Subir tus cambios al repositorio compartido para que el resto del equipo los disfrute (o los sufra). Del inglés *push*, empujar, que es justo lo que haces: empujar tu código hacia los demás y huir. Su variante más temida es pushear un viernes a las seis de la tarde, y la más letal, pushear con fuerza (*force push*), que borra el trabajo de tus compañeros como quien pisa un castillo de arena.
@@ -78,3 +78,18 @@ git push --force      # pushear y que Dios reparta suerte
 ```
 
 **Ver también:** [programear](#programear)
+
+## remotear
+Trabajar desde fuera de la oficina con permiso de la empresa: conectarte a la VPN desde casa, desde el pueblo o desde la terraza de un bar, y que a efectos legales cuente como si estuvieras en tu silla. Cuando te dejan remotear, has triunfado en la vida. El remoteador profesional tiene la cámara apuntando a una estantería con libros que no ha leído, el micro en silencio y, fuera de plano, una lavadora centrifugando, la lumbre encendida y un plato de lentejas en el fuego.
+
+**Ejemplos:**
+- «Mañana remoteo, que viene el técnico de la caldera.» (spoiler: no viene ningún técnico)
+- «¿Estás en la daily?» «Sí, sí, remoteando.» (está tendiendo la ropa con el móvil en el bolsillo)
+- «Remotear es ganar: entre commit y commit he puesto tres lavadoras.»
+
+```bash
+vpn up && git pull   # remoteando
+echo "lavadora 2/3"  # productividad real
+```
+
+**Ver también:** [pushear](#pushear) · [floodear](#floodear)
