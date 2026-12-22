@@ -265,7 +265,7 @@ Dícese de sentarse a tomar café mientras se quema la casa y decir que todo va 
 
 [![Un perro con sombrero toma café en una habitación en llamas y dice: This is fine](https://media.giphy.com/media/QMHoU66sBXqqLqYvGO/giphy.gif)](https://giphy.com/gifs/this-is-fine-QMHoU66sBXqqLqYvGO)
 
-<sub>El perro es de **[KC Green](https://kcgreendotcom.com)**, de la tira «On Fire» de su webcómic [Gunshow](https://gunshowcomic.com) (2013). La animación es de Adult Swim, vía GIPHY.</sub>
+<sub>El perro es de **[KC Green](https://kcgreendotcom.com)**, de la tira [«On Fire»](https://gunshowcomic.com/648) de su webcómic [Gunshow](https://gunshowcomic.com) (2013). El GIF son solo las dos primeras viñetas: **[aquí están las seis](https://gunshowcomic.com/648)**, y el perro no acaba bien. La animación es de Adult Swim, vía GIPHY.</sub>
 
 **Ejemplos:**
 - «¿Qué tal va el despliegue?» «This is fine.» (sale humo)
