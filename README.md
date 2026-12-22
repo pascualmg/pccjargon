@@ -95,6 +95,24 @@ git push --force      # pushear y que Dios reparta suerte
 
 **Ver también:** [programear](#programear)
 
+## refactorear
+Dícese de cambiar el código por dentro sin que cambie lo que hace por fuera, o eso juras tú (del inglés *refactor*, *refactoring*; los finos dicen «refactorizar»). Es el arte de mover los muebles de sitio en una casa que se cae: queda más bonita y se cae igual. Se promete siempre y se hace nunca, salvo un viernes por la tarde, sin tests, y tocando 47 ficheros «porque ya que estaba».
+
+**Ejemplos:**
+- «No es un bug, es que estoy refactoreando.»
+- «Ya lo refactoreo en el siguiente sprint.» (el siguiente sprint lleva tres años sin llegar)
+- «Solo iba a cambiar el nombre de una variable y he refactoreado medio proyecto.»
+
+```javascript
+// antes: funciona, nadie sabe por qué
+function calcula(x) { return x * 2 + 0 }
+
+// después de refactorear: tampoco
+const CalculadoraFactoryStrategy = new AbstractDoblador().build().calcula
+```
+
+**Ver también:** [programear](#programear) · [pushear](#pushear)
+
 ## remotear
 Trabajar desde fuera de la oficina con permiso de la empresa: conectarte a la VPN desde casa, desde el pueblo o desde la terraza de un bar, y que a efectos legales cuente como si estuvieras en tu silla. Cuando te dejan remotear, has triunfado en la vida. El remoteador profesional tiene la cámara apuntando a una estantería con libros que no ha leído, el micro en silencio y, fuera de plano, una lavadora centrifugando, la lumbre encendida y un plato de lentejas en el fuego.
 
