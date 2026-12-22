@@ -8,8 +8,10 @@ mitad castellano, cien por cien verdad. Cada palabra tiene su enlace directo: p�
 | [**autonix**](#autonix) | Tú mandas, las IA curran y todo queda escrito | 🟢 |
 | [**deployar**](#deployar) | Soltar tu código donde lo usa gente de verdad | 🔥🔥🔥 |
 | [**floodear**](#floodear) | Ocho mensajes seguidos cuando bastaba uno | 🔥 |
+| [**fuego**](#fuego) | Producción arde y catorce personas miran cómo teclea una | 🔥🔥🔥 |
 | [**harcodear**](#harcodear) | Escribir a fuego un dato que mañana cambia | 🔥🔥 |
 | [**harness**](#harness) | La jaula donde la IA hace el cabra sin matarse | 🟢 |
+| [**hotfix**](#hotfix) | Apagar el fuego en pijama y con un cubo que igual es gasolina | 🔥🔥🔥 |
 | [**passear**](#passear) | Llevar un dato de mano en mano hasta quien lo usa | 🔥 |
 | [**programear**](#programear) | Programar como te sale de ahí mismo | 🔥🔥🔥 |
 | [**pushear**](#pushear) | Mandar tu código a los demás y salir corriendo | 🔥🔥 |
@@ -75,6 +77,27 @@ while true; do enviar-mensaje "¿has visto mi último commit?"; done   # floodeo
 [⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
 
 ---
+## fuego
+Dícese de cuando algo se rompe en producción y arde el chat, el teléfono y el culo de alguien, normalmente el del que menos culpa tiene. Todo fuego empieza igual, con un «¿a alguien más le va lento?», y pasa por las mismas fases: «a mí me funciona», «será la caché», «¿quién ha tocado algo?», silencio, y un jefe que entra en la llamada con la cámara puesta. Enseguida hay catorce personas mirando cómo teclea una, que es la forma que tiene la empresa de echar agua. Se apaga con un [hotfix](#hotfix), que con un poco de suerte es agua y con un poco menos es gasolina.
+
+**Ejemplos:**
+- «¿Es un fuego o es urgente?» «Es urgente.» «Entonces mañana.»
+- «Yo no he tocado nada.» (ha tocado algo)
+- «Tranquilos, está controlado.» (huele a pollo)
+- «¿Desde cuándo está ardiendo?» «Desde el viernes, pero hasta hoy no se había quejado nadie.»
+
+```bash
+tail -f produccion.log   # la chimenea
+git blame                # buscar al del mechero
+git blame                # mierda, soy yo
+```
+
+**Ver también:** [hotfix](#hotfix) · [deployar](#deployar)
+
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
+
 ## harcodear
 Acción de settear el valor de una variable, objeto o función con un valor literal, escrito a fuego en el código, en vez de sacarlo de una constante o de la configuración como deberías. Funciona perfectamente hasta el día que ese valor cambia y hay que buscarlo en cuarenta ficheros, a las tres de la mañana, con producción caída. Del inglés *hardcode*: código duro, como la cabeza del que lo escribió.
 
@@ -107,6 +130,27 @@ rm -rf clientes/   # fuera del harness: actualizar el currículum
 ```
 
 **Ver también:** [autonix](#autonix) · [harcodear](#harcodear)
+
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
+
+## hotfix
+Dícese del arreglo que se hace corriendo, sudando y con producción en llamas (del inglés *hot*, caliente, y *fix*, arreglo: un apaño que quema). Es como se apaga un [fuego](#fuego): entras en pijama, con un cubo, a oscuras, y sales diciendo que estaba todo pensado. La norma dice que se toca una sola línea y se sale sin mirar atrás; la tradición, que esa línea lleva encima un comentario de «TEMPORAL, quitar mañana» que hoy cumple seis años. Un buen hotfix no se nota. Uno malo se arregla con otro hotfix, y a eso los expertos lo llaman «jueves».
+
+**Ejemplos:**
+- «Es un hotfix, una línea de nada.» (trae cuarenta ficheros)
+- «¿Lo has probado?» «Es un hotfix.» «Ya, pero ¿lo has probado?» «Es un HOTFIX.»
+- «Hotfix del hotfix del hotfix, ahora sí.» (ahora no)
+
+```javascript
+// TEMPORAL, quitar mañana (2019)
+if (cliente === "el que grita") {
+  return true
+}
+```
+
+**Ver también:** [fuego](#fuego) · [harcodear](#harcodear) · [pushear](#pushear)
 
 [⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
 
