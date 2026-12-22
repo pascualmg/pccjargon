@@ -3,7 +3,20 @@
 La jerga que se habla en las oficinas de programadores y que la RAE no va a aceptar nunca. Mitad inglés,
 mitad castellano, cien por cien verdad. Cada palabra tiene su enlace directo: pásaselo a quien no te entienda.
 
-**Palabras:** [autonix](#autonix) · [deployar](#deployar) · [floodear](#floodear) · [harcodear](#harcodear) · [harness](#harness) · [passear](#passear) · [programear](#programear) · [pushear](#pushear) · [refactorear](#refactorear) · [remotear](#remotear)
+| Palabra | En cristiano | Peligro |
+|---|---|:---:|
+| [**autonix**](#autonix) | Tú mandas, las IA curran y todo queda escrito | 🟢 |
+| [**deployar**](#deployar) | Soltar tu código donde lo usa gente de verdad | 🔥🔥🔥 |
+| [**floodear**](#floodear) | Ocho mensajes seguidos cuando bastaba uno | 🔥 |
+| [**harcodear**](#harcodear) | Escribir a fuego un dato que mañana cambia | 🔥🔥 |
+| [**harness**](#harness) | La jaula donde la IA hace el cabra sin matarse | 🟢 |
+| [**passear**](#passear) | Llevar un dato de mano en mano hasta quien lo usa | 🔥 |
+| [**programear**](#programear) | Programar como te sale de ahí mismo | 🔥🔥🔥 |
+| [**pushear**](#pushear) | Mandar tu código a los demás y salir corriendo | 🔥🔥 |
+| [**refactorear**](#refactorear) | Mover los muebles de una casa que se cae | 🔥🔥 |
+| [**remotear**](#remotear) | Trabajar desde casa, lavadora incluida | 🟢 |
+
+<sub>🟢 inofensivo · 🔥 molesta · 🔥🔥 alguien se queda hasta tarde · 🔥🔥🔥 llama a tu madre</sub>
 
 ## autonix
 Dícese del reglamento de convivencia entre una persona y su cuadrilla de inteligencias artificiales: tú decides, ellas curran, y ninguna da nada por bueno porque «a mí me va». Una dice qué hay que hacer, otra lo hace, otra lo intenta romper con toda su mala leche, y todo queda escrito para cuando mañana no se acuerde nadie, tú el primero. Si el [harness](#harness) es la jaula, autonix es la jaula, el domador y el manual del circo. El nombre junta *auto* (se hace solo) y *Nix* (la herramienta que consigue que funcione igual en tu ordenador que en el mío), y suena a jarabe para la tos.
@@ -21,6 +34,10 @@ nix run .#test   # ¿funciona o solo lo parece?
 
 **Ver también:** [harness](#harness) · [programear](#programear)
 
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
+
 ## deployar
 Llevar tu código de tu ordenador, donde funcionaba perfectamente, a producción, donde lo usan clientes de verdad y deja de funcionar al instante. Del inglés *deploy*, desplegar, como un paracaídas: si se abre, eres un héroe; si no, la caída la ve toda la empresa. Va acompañado de un ritual: refrescar los logs sin parpadear, aguantar la respiración y prometer a los dioses que nunca más deployarás un viernes.
 
@@ -37,6 +54,10 @@ deploy rollback             # deployar marcha atrás, con cara de que no ha pasa
 
 **Ver también:** [pushear](#pushear) · [programear](#programear)
 
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
+
 ## floodear
 Dícese de inundar un chat con mensajes seguidos, uno detrás de otro, sin dejar meter baza al de enfrente. Viene del inglés *flood* (inundación). El floodeador no escribe un párrafo: escribe ocho mensajes de una línea, y el móvil de la víctima vibra como una lavadora centrifugando. Suele acabar con la disculpa ritual: «ya paro de floodearte», que nunca es verdad.
 
@@ -50,6 +71,10 @@ while true; do enviar-mensaje "¿has visto mi último commit?"; done   # floodeo
 ```
 
 **Ver también:** [programear](#programear)
+
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
 ## harcodear
 Acción de settear el valor de una variable, objeto o función con un valor literal, escrito a fuego en el código, en vez de sacarlo de una constante o de la configuración como deberías. Funciona perfectamente hasta el día que ese valor cambia y hay que buscarlo en cuarenta ficheros, a las tres de la mañana, con producción caída. Del inglés *hardcode*: código duro, como la cabeza del que lo escribió.
 
@@ -63,6 +88,10 @@ const precio = base * 1.21 // harcodeado y además repetido: nivel experto
 ```
 
 **Ver también:** [programear](#programear)
+
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
 
 ## harness
 Dícese del arnés (que es lo que significa en inglés) que le pones al código, o a la inteligencia artificial que lo escribe, para que haga el cabra sin matarse. Es un sitio cerrado con todo de mentira: datos falsos, clientes falsos y dinero falso, donde se puede romper lo que haga falta y saber al momento si algo se ha roto. Como el arnés de escalar: no te hace subir mejor, pero cuando te caes se queda en anécdota. Sin harness también se puede, claro; se llama «probar en producción» y se hace una sola vez. [autonix](#autonix), por ejemplo, es un harness con normas, con jefe y con muy mala leche.
@@ -78,6 +107,10 @@ rm -rf clientes/   # fuera del harness: actualizar el currículum
 ```
 
 **Ver también:** [autonix](#autonix) · [harcodear](#harcodear)
+
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
 
 ## passear
 Dícese del método utilizado para llevarse una variable o función desde un scope superior a uno inferior pasándola como parámetro en las subsecuentes llamadas de forma anidada. La variable va de función en función como el paquete de una mensajería: nadie la usa, todos la reenvían, y solo la abre el último de la fila.
@@ -97,6 +130,10 @@ A(foo) // passea el parámetro foo
 
 **Ver también:** [programear](#programear)
 
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
+
 ## programear
 Casi sinónimo de programar, con la sutil diferencia de hacerlo como te salga de la picha (de ahí lo de mear). Independientemente del objetivo final de la tarea a llevar a cabo y de las normas impuestas. El código programeado funciona, nadie sabe por qué, y nadie se atreve a tocarlo.
 
@@ -112,6 +149,10 @@ if (usuario == "admin" || usuario == "Admin" || usuario == "ADMIN " || true) {
 
 **Ver también:** [harcodear](#harcodear) · [pushear](#pushear) · [remotear](#remotear)
 
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
+
 ## pushear
 Subir tus cambios al repositorio compartido para que el resto del equipo los disfrute (o los sufra). Del inglés *push*, empujar, que es justo lo que haces: empujar tu código hacia los demás y huir. Su variante más temida es pushear un viernes a las seis de la tarde, y la más letal, pushear con fuerza (*force push*), que borra el trabajo de tus compañeros como quien pisa un castillo de arena.
 
@@ -125,6 +166,10 @@ git push --force      # pushear y que Dios reparta suerte
 ```
 
 **Ver también:** [programear](#programear)
+
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
 
 ## refactorear
 Dícese de cambiar el código por dentro sin que cambie lo que hace por fuera, o eso juras tú (del inglés *refactor*, *refactoring*; los finos dicen «refactorizar»). Es el arte de mover los muebles de sitio en una casa que se cae: queda más bonita y se cae igual. Se promete siempre y se hace nunca, salvo un viernes por la tarde, sin tests, y tocando 47 ficheros «porque ya que estaba».
@@ -144,6 +189,10 @@ const CalculadoraFactoryStrategy = new AbstractDoblador().build().calcula
 
 **Ver también:** [programear](#programear) · [pushear](#pushear)
 
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
+
 ## remotear
 Trabajar desde fuera de la oficina con permiso de la empresa: conectarte a la VPN desde casa, desde el pueblo o desde la terraza de un bar, y que a efectos legales cuente como si estuvieras en tu silla. Cuando te dejan remotear, has triunfado en la vida. El remoteador profesional tiene la cámara apuntando a una estantería con libros que no ha leído, el micro en silencio y, fuera de plano, una lavadora centrifugando, la lumbre encendida y un plato de lentejas en el fuego.
 
@@ -158,3 +207,7 @@ echo "lavadora 2/3"  # productividad real
 ```
 
 **Ver también:** [pushear](#pushear) · [floodear](#floodear)
+
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
