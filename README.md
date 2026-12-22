@@ -17,6 +17,7 @@ mitad castellano, cien por cien verdad. Cada palabra tiene su enlace directo: p�
 | [**pushear**](#pushear) | Mandar tu código a los demás y salir corriendo | 🔥🔥 |
 | [**refactorear**](#refactorear) | Mover los muebles de una casa que se cae | 🔥🔥 |
 | [**remotear**](#remotear) | Trabajar desde casa, lavadora incluida | 🟢 |
+| [**this is fine**](#this-is-fine) | Tomarse el café con la casa ardiendo | 🔥🔥🔥 |
 
 <sub>🟢 inofensivo · 🔥 molesta · 🔥🔥 alguien se queda hasta tarde · 🔥🔥🔥 llama a tu madre</sub>
 
@@ -80,6 +81,8 @@ while true; do enviar-mensaje "¿has visto mi último commit?"; done   # floodeo
 ## fuego
 Dícese de cuando algo se rompe en producción y arde el chat, el teléfono y el culo de alguien, normalmente el del que menos culpa tiene. Todo fuego empieza igual, con un «¿a alguien más le va lento?», y pasa por las mismas fases: «a mí me funciona», «será la caché», «¿quién ha tocado algo?», silencio, y un jefe que entra en la llamada con la cámara puesta. Enseguida hay catorce personas mirando cómo teclea una, que es la forma que tiene la empresa de echar agua. Se apaga con un [hotfix](#hotfix), que con un poco de suerte es agua y con un poco menos es gasolina.
 
+![Una oficina en llamas; en la pantalla pone: todo va bien](img/todo-va-bien.svg)
+
 **Ejemplos:**
 - «¿Es un fuego o es urgente?» «Es urgente.» «Entonces mañana.»
 - «Yo no he tocado nada.» (ha tocado algo)
@@ -92,7 +95,7 @@ git blame                # buscar al del mechero
 git blame                # mierda, soy yo
 ```
 
-**Ver también:** [hotfix](#hotfix) · [deployar](#deployar)
+**Ver también:** [hotfix](#hotfix) · [this is fine](#this-is-fine) · [deployar](#deployar)
 
 [⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
 
@@ -251,6 +254,29 @@ echo "lavadora 2/3"  # productividad real
 ```
 
 **Ver también:** [pushear](#pushear) · [floodear](#floodear)
+
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
+
+
+## this is fine
+Dícese de sentarse a tomar café mientras se quema la casa y decir que todo va bien (del inglés, «esto va bien», que es justo lo que no va). Es el estado natural del programador: el servidor arde, el móvil no para de sonar, hay catorce personas en la llamada y él da otro sorbito. No es valentía ni es inconsciencia, es que ya ha visto más [fuegos](#fuego) y sabe que el café frío no lo arregla ningún [hotfix](#hotfix).
+
+[![Un perro con sombrero toma café en una habitación en llamas y dice: This is fine](https://media.giphy.com/media/QMHoU66sBXqqLqYvGO/giphy.gif)](https://giphy.com/gifs/this-is-fine-QMHoU66sBXqqLqYvGO)
+
+<sub>El perro es de **[KC Green](https://kcgreendotcom.com)**, de la tira «On Fire» de su webcómic [Gunshow](https://gunshowcomic.com) (2013). La animación es de Adult Swim, vía GIPHY.</sub>
+
+**Ejemplos:**
+- «¿Qué tal va el despliegue?» «This is fine.» (sale humo)
+- «Hay 4.000 errores por minuto.» «Ayer había 5.000. Vamos mejorando.»
+- «¿Te has quemado?» «Solo por dentro.»
+
+```bash
+./desplegar.sh || echo "this is fine"
+```
+
+**Ver también:** [fuego](#fuego) · [hotfix](#hotfix) · [deployar](#deployar)
 
 [⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
 

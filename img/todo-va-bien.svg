@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Una oficina en llamas. En la pantalla pone: todo va bien.">
+  <style>
+    .f{animation:f .7s ease-in-out infinite alternate;transform-origin:0 0}
+    @keyframes f{from{transform:scale(1,.86) skewX(-5deg)}to{transform:scale(.94,1.14) skewX(6deg)}}
+    .h{animation:h 3s linear infinite}
+    @keyframes h{0%{transform:translateY(8px);opacity:0}40%{opacity:.5}100%{transform:translateY(-22px);opacity:0}}
+    .c{animation:c 1s steps(1) infinite}@keyframes c{50%{opacity:0}}
+    .r{animation:c .5s steps(1) infinite}
+    text{font-family:monospace}
+  </style>
+  <rect width="640" height="300" rx="14" fill="#4a1c12"/>
+  <rect y="238" width="640" height="62" fill="#2b120c"/>
+  <g><rect x="42" y="78" width="104" height="164" rx="6" fill="#263238"/>
+  <rect x="52" y="92" width="84" height="20" rx="3" fill="#37474f"/><circle class="r" cx="64" cy="102" r="4" fill="#ff1744"/><rect x="76" y="100" width="50" height="4" fill="#546e7a"/>
+  <rect x="52" y="122" width="84" height="20" rx="3" fill="#37474f"/><circle class="r" cx="64" cy="132" r="4" fill="#ff1744"/><rect x="76" y="130" width="50" height="4" fill="#546e7a"/>
+  <rect x="52" y="152" width="84" height="20" rx="3" fill="#37474f"/><circle class="r" cx="64" cy="162" r="4" fill="#ff1744"/><rect x="76" y="160" width="50" height="4" fill="#546e7a"/>
+  <rect x="52" y="182" width="84" height="20" rx="3" fill="#37474f"/><circle class="r" cx="64" cy="192" r="4" fill="#ff1744"/><rect x="76" y="190" width="50" height="4" fill="#546e7a"/>
+  <rect x="52" y="212" width="84" height="20" rx="3" fill="#37474f"/><circle class="r" cx="64" cy="222" r="4" fill="#ff1744"/><rect x="76" y="220" width="50" height="4" fill="#546e7a"/>
+  </g>
+  <g transform="translate(70 84) scale(1.0)"><g class="f" style="animation-delay:0s"><path d="M0 0C-26 0-30-26-18-42C-14-34-10-32-8-34C-14-54 0-68 6-78C6-60 26-48 24-24C23-8 14 0 0 0Z" fill="#f4511e"/><path d="M1 0C-13 0-15-14-8-24C-5-19-3-19-2-21C-3-33 4-40 7-45C8-34 16-27 15-14C14-5 9 0 1 0Z" fill="#ffca28"/></g></g>
+  <g transform="translate(118 84) scale(.8)"><g class="f" style="animation-delay:.3s"><path d="M0 0C-26 0-30-26-18-42C-14-34-10-32-8-34C-14-54 0-68 6-78C6-60 26-48 24-24C23-8 14 0 0 0Z" fill="#f4511e"/><path d="M1 0C-13 0-15-14-8-24C-5-19-3-19-2-21C-3-33 4-40 7-45C8-34 16-27 15-14C14-5 9 0 1 0Z" fill="#ffca28"/></g></g>
+  <g transform="translate(22 262) scale(1.1)"><g class="f" style="animation-delay:.2s"><path d="M0 0C-26 0-30-26-18-42C-14-34-10-32-8-34C-14-54 0-68 6-78C6-60 26-48 24-24C23-8 14 0 0 0Z" fill="#f4511e"/><path d="M1 0C-13 0-15-14-8-24C-5-19-3-19-2-21C-3-33 4-40 7-45C8-34 16-27 15-14C14-5 9 0 1 0Z" fill="#ffca28"/></g></g>
+  <g transform="translate(176 262) scale(1.2)"><g class="f" style="animation-delay:.5s"><path d="M0 0C-26 0-30-26-18-42C-14-34-10-32-8-34C-14-54 0-68 6-78C6-60 26-48 24-24C23-8 14 0 0 0Z" fill="#f4511e"/><path d="M1 0C-13 0-15-14-8-24C-5-19-3-19-2-21C-3-33 4-40 7-45C8-34 16-27 15-14C14-5 9 0 1 0Z" fill="#ffca28"/></g></g>
+  <rect x="214" y="212" width="290" height="12" rx="3" fill="#8d6e63"/>
+  <rect x="230" y="224" width="12" height="56" fill="#6d4c41"/><rect x="476" y="224" width="12" height="56" fill="#6d4c41"/>
+  <rect x="246" y="74" width="184" height="116" rx="8" fill="#111"/><rect x="254" y="82" width="168" height="100" rx="3" fill="#0d2818"/>
+  <rect x="326" y="190" width="24" height="16" fill="#111"/><rect x="300" y="204" width="76" height="8" rx="3" fill="#111"/>
+  <text x="264" y="106" font-size="12" fill="#ff5252">ERROR ERROR ERROR</text>
+  <text x="264" y="124" font-size="12" fill="#ff5252">ERROR ERROR ERROR</text>
+  <text x="264" y="158" font-size="17" font-weight="bold" fill="#69f0ae">todo va bien<tspan class="c">_</tspan></text>
+  <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path class="h" d="M458 168q-6-8 0-16"/><path class="h" style="animation-delay:1.2s" d="M470 168q6-8 0-16"/></g>
+  <path d="M444 176h40v26q0 10-10 10h-20q-10 0-10-10Z" fill="#eceff1"/><path d="M484 182q16 0 14 12t-16 8" fill="none" stroke="#eceff1" stroke-width="5"/>
+  <g transform="translate(306 296) scale(.9)"><g class="f" style="animation-delay:.1s"><path d="M0 0C-26 0-30-26-18-42C-14-34-10-32-8-34C-14-54 0-68 6-78C6-60 26-48 24-24C23-8 14 0 0 0Z" fill="#f4511e"/><path d="M1 0C-13 0-15-14-8-24C-5-19-3-19-2-21C-3-33 4-40 7-45C8-34 16-27 15-14C14-5 9 0 1 0Z" fill="#ffca28"/></g></g>
+  <g transform="translate(404 298) scale(.8)"><g class="f" style="animation-delay:.4s"><path d="M0 0C-26 0-30-26-18-42C-14-34-10-32-8-34C-14-54 0-68 6-78C6-60 26-48 24-24C23-8 14 0 0 0Z" fill="#f4511e"/><path d="M1 0C-13 0-15-14-8-24C-5-19-3-19-2-21C-3-33 4-40 7-45C8-34 16-27 15-14C14-5 9 0 1 0Z" fill="#ffca28"/></g></g>
+  <g transform="translate(540 266) scale(1.7)"><g class="f" style="animation-delay:.15s"><path d="M0 0C-26 0-30-26-18-42C-14-34-10-32-8-34C-14-54 0-68 6-78C6-60 26-48 24-24C23-8 14 0 0 0Z" fill="#f4511e"/><path d="M1 0C-13 0-15-14-8-24C-5-19-3-19-2-21C-3-33 4-40 7-45C8-34 16-27 15-14C14-5 9 0 1 0Z" fill="#ffca28"/></g></g>
+  <g transform="translate(604 270) scale(1.3)"><g class="f" style="animation-delay:.45s"><path d="M0 0C-26 0-30-26-18-42C-14-34-10-32-8-34C-14-54 0-68 6-78C6-60 26-48 24-24C23-8 14 0 0 0Z" fill="#f4511e"/><path d="M1 0C-13 0-15-14-8-24C-5-19-3-19-2-21C-3-33 4-40 7-45C8-34 16-27 15-14C14-5 9 0 1 0Z" fill="#ffca28"/></g></g>
+  <g transform="translate(520 288) scale(.8)"><g class="f" style="animation-delay:.6s"><path d="M0 0C-26 0-30-26-18-42C-14-34-10-32-8-34C-14-54 0-68 6-78C6-60 26-48 24-24C23-8 14 0 0 0Z" fill="#f4511e"/><path d="M1 0C-13 0-15-14-8-24C-5-19-3-19-2-21C-3-33 4-40 7-45C8-34 16-27 15-14C14-5 9 0 1 0Z" fill="#ffca28"/></g></g>
+</svg>
