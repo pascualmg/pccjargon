@@ -3,7 +3,23 @@
 La jerga que se habla en las oficinas de programadores y que la RAE no va a aceptar nunca. Mitad inglés,
 mitad castellano, cien por cien verdad. Cada palabra tiene su enlace directo: pásaselo a quien no te entienda.
 
-**Palabras:** [deployar](#deployar) · [floodear](#floodear) · [harcodear](#harcodear) · [passear](#passear) · [programear](#programear) · [pushear](#pushear) · [remotear](#remotear)
+**Palabras:** [autonix](#autonix) · [deployar](#deployar) · [floodear](#floodear) · [harcodear](#harcodear) · [harness](#harness) · [passear](#passear) · [programear](#programear) · [pushear](#pushear) · [refactorear](#refactorear) · [remotear](#remotear)
+
+## autonix
+Dícese del reglamento de convivencia entre una persona y su cuadrilla de inteligencias artificiales: tú decides, ellas curran, y ninguna da nada por bueno porque «a mí me va». Una dice qué hay que hacer, otra lo hace, otra lo intenta romper con toda su mala leche, y todo queda escrito para cuando mañana no se acuerde nadie, tú el primero. Si el [harness](#harness) es la jaula, autonix es la jaula, el domador y el manual del circo. El nombre junta *auto* (se hace solo) y *Nix* (la herramienta que consigue que funcione igual en tu ordenador que en el mío), y suena a jarabe para la tos.
+
+**Ejemplos:**
+- «¿Lo has hecho tú?» «Lo ha hecho autonix. Yo he decidido, que cansa más.»
+- «Funciona.» «¿Lo has roto a propósito para ver si salta el test?» «...» «Pues no funciona.»
+- «Es como tener becarios que no duermen, no comen y encima te corrigen a ti.»
+
+```bash
+nix run .#dev    # se levanta todo solo
+nix run .#test   # ¿funciona o solo lo parece?
+# desplegar a producción sin querer: no se puede, y ahí está la gracia
+```
+
+**Ver también:** [harness](#harness) · [programear](#programear)
 
 ## deployar
 Llevar tu código de tu ordenador, donde funcionaba perfectamente, a producción, donde lo usan clientes de verdad y deja de funcionar al instante. Del inglés *deploy*, desplegar, como un paracaídas: si se abre, eres un héroe; si no, la caída la ve toda la empresa. Va acompañado de un ritual: refrescar los logs sin parpadear, aguantar la respiración y prometer a los dioses que nunca más deployarás un viernes.
@@ -47,6 +63,21 @@ const precio = base * 1.21 // harcodeado y además repetido: nivel experto
 ```
 
 **Ver también:** [programear](#programear)
+
+## harness
+Dícese del arnés (que es lo que significa en inglés) que le pones al código, o a la inteligencia artificial que lo escribe, para que haga el cabra sin matarse. Es un sitio cerrado con todo de mentira: datos falsos, clientes falsos y dinero falso, donde se puede romper lo que haga falta y saber al momento si algo se ha roto. Como el arnés de escalar: no te hace subir mejor, pero cuando te caes se queda en anécdota. Sin harness también se puede, claro; se llama «probar en producción» y se hace una sola vez. [autonix](#autonix), por ejemplo, es un harness con normas, con jefe y con muy mala leche.
+
+**Ejemplos:**
+- «¿Y si la IA lo borra todo?» «Que lo borre, está en el harness.»
+- «En mi ordenador funciona.» «Ya, pero ¿y en el harness?» (silencio)
+- «Le he puesto un harness a la IA y ahora se equivoca igual, pero me entero yo antes que el cliente.»
+
+```bash
+rm -rf clientes/   # en el harness: jajaja, otra vez
+rm -rf clientes/   # fuera del harness: actualizar el currículum
+```
+
+**Ver también:** [autonix](#autonix) · [harcodear](#harcodear)
 
 ## passear
 Dícese del método utilizado para llevarse una variable o función desde un scope superior a uno inferior pasándola como parámetro en las subsecuentes llamadas de forma anidada. La variable va de función en función como el paquete de una mensajería: nadie la usa, todos la reenvían, y solo la abre el último de la fila.
