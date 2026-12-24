@@ -18,6 +18,7 @@ mitad castellano, cien por cien verdad. Cada palabra tiene su enlace directo: p�
 | [**pushear**](#pushear) | Mandar tu código a los demás y salir corriendo | 🔥🔥 |
 | [**refactorear**](#refactorear) | Mover los muebles de una casa que se cae | 🔥🔥 |
 | [**remotear**](#remotear) | Trabajar desde casa, lavadora incluida | 🟢 |
+| [**tasktree**](#tasktree) | La lista de la compra, con ramas y con mirada | 🔥 |
 | [**this is fine**](#this-is-fine) | Tomarse el café con la casa ardiendo | 🔥🔥🔥 |
 
 <sub>🟢 inofensivo · 🔥 molesta · 🔥🔥 alguien se queda hasta tarde · 🔥🔥🔥 llama a tu madre</sub>
@@ -277,6 +278,28 @@ echo "lavadora 2/3"  # productividad real
 ```
 
 **Ver también:** [pushear](#pushear) · [floodear](#floodear)
+
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
+
+
+## tasktree
+Dícese de la lista de la compra con estudios: le salen ramas, cada una tiene dueño y siempre hay una que pone «te toca» y te mira fijamente. Del inglés *task* (tarea) y *tree* (árbol), o sea, algo que en cristiano suena a que hay que regarlo. Las tareas van unas dentro de otras, la de arriba va antes que la de abajo y, como se ve entero de un vistazo, se acabó lo de «uy, no me acordaba».
+
+**Ejemplos:**
+- «¿En qué andas?» «Míralo en el tasktree, que yo ya no me acuerdo.»
+- «Esto es urgentísimo.» «Pues súbelo en el tasktree y baja otra cosa.» «Bueno, tampoco tanto.»
+- «Llevo todo el día sin hacer nada.» «Pone que has cerrado diecisiete.»
+
+```org
+* Navidad
+** DONE Bajar el árbol del trastero
+** NEXT Desenredar las luces
+** TOCA ¿Estrella o ángel en la punta?
+```
+
+**Ver también:** [autonix](#autonix) · [this is fine](#this-is-fine)
 
 [⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
 
