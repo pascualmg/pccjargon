@@ -6,6 +6,7 @@ mitad castellano, cien por cien verdad. Cada palabra tiene su enlace directo: p�
 | Palabra | En cristiano | Peligro |
 |---|---|:---:|
 | [**autonix**](#autonix) | Tú mandas, las IA curran y todo queda escrito | 🟢 |
+| [**autonixificar**](#autonixificar) | Enseñar a obedecer a un proyecto que solo hacía caso a uno | 🔥 |
 | [**deployar**](#deployar) | Soltar tu código donde lo usa gente de verdad | 🔥🔥🔥 |
 | [**floodear**](#floodear) | Ocho mensajes seguidos cuando bastaba uno | 🔥 |
 | [**fuego**](#fuego) | Producción arde y catorce personas miran cómo teclea una | 🔥🔥🔥 |
@@ -36,6 +37,28 @@ nix run .#test   # ¿funciona o solo lo parece?
 ```
 
 **Ver también:** [harness](#harness) · [programear](#programear)
+
+[⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
+
+---
+
+## autonixificar
+Dícese de coger un proyecto que solo arranca en el ordenador de uno, los martes y si está de buenas, y dejarlo arrancando en cualquiera con un solo comando. No se tira nada y no se reescribe todo: se envuelve al bicho, se le ponen correa, cartilla y [harness](#harness), y se le enseña a obedecer las mismas órdenes que a los demás. Es como meter a tu cuñado en vereda, pero posible. Efecto secundario conocido: el que autonixifica uno ya no puede parar, y acaba mirando la tostadora con ojitos.
+
+**Ejemplos:**
+- «¿Cómo se arranca esto?» «Pregúntale a uno que se fue en 2019.» «Vale, lo autonixifico.»
+- «Solo iba a cambiar el color de un botón.» «¿Y?» «He autonixificado el proyecto entero.»
+- «Cariño, he autonixificado la lista de la compra.» «¿Y la leche?» «La leche no, pero la lista arranca en cualquier nevera.»
+
+```bash
+# antes de autonixificar
+cat LEEME_ESTE_SI_v3_final.txt   # 47 pasos; el 12 es «reza»
+
+# después de autonixificar
+nix run .#dev                    # ya está. sospechoso, pero ya está
+```
+
+**Ver también:** [autonix](#autonix) · [harness](#harness) · [refactorear](#refactorear)
 
 [⬆ volver al índice](#pccjargon-el-diccionario-prohibido)
 
